@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="498" height="298" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="250" y1="80" x2="110" y2="225" stroke="#0369a1" stroke-width="4"/>
+<line x1="250" y1="80" x2="390" y2="225" stroke="#0369a1" stroke-width="4"/>
+<line x1="160" y1="240" x2="340" y2="240" stroke="#dc2626" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="138" y="140" text-anchor="end" font-size="14" fill="#0c4a6e">kalıcı tünel</text>
+<text x="362" y="140" font-size="14" fill="#0c4a6e">kalıcı tünel</text>
+<circle cx="250" cy="240" r="17" fill="#fff" stroke="#dc2626" stroke-width="3"/>
+<text x="250" y="247" text-anchor="middle" font-size="20" font-weight="bold" fill="#dc2626">?</text>
+<rect x="175" y="40" width="150" height="44" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="250" y="68" text-anchor="middle" font-size="16" font-weight="bold" fill="#0c4a6e">Merkez (hub)</text>
+<rect x="45" y="218" width="115" height="44" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="102" y="246" text-anchor="middle" font-size="16" font-weight="bold" fill="#0c4a6e">Şube 1</text>
+<rect x="340" y="218" width="115" height="44" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="397" y="246" text-anchor="middle" font-size="16" font-weight="bold" fill="#0c4a6e">Şube 2</text>
+<text x="250" y="288" text-anchor="middle" font-size="13" fill="#475569">Altyapı: internet</text>
+</svg>

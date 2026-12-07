@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 170" width="480" height="170" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="478" height="168" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="240" y="32" text-anchor="middle" font-size="15" fill="#475569">İlk oktetin bitleri (x = 0 veya 1 olabilir)</text>
+<rect x="40" y="50" width="46" height="50" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="63.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#0c4a6e">1</text>
+<rect x="90" y="50" width="46" height="50" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="113.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#0c4a6e">1</text>
+<rect x="140" y="50" width="46" height="50" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="163.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#0c4a6e">0</text>
+<rect x="190" y="50" width="46" height="50" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="213.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">x</text>
+<rect x="240" y="50" width="46" height="50" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="263.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">x</text>
+<rect x="290" y="50" width="46" height="50" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="313.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">x</text>
+<rect x="340" y="50" width="46" height="50" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="363.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">x</text>
+<rect x="390" y="50" width="46" height="50" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="413.0" y="83" text-anchor="middle" font-size="22" font-weight="bold" font-family="DejaVu Sans Mono, monospace" fill="#94a3b8">x</text>
+<text x="63.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">128</text>
+<text x="113.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">64</text>
+<text x="163.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">32</text>
+<text x="213.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">16</text>
+<text x="263.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">8</text>
+<text x="313.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">4</text>
+<text x="363.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">2</text>
+<text x="413.0" y="124" text-anchor="middle" font-size="13" fill="#64748b">1</text>
+<text x="240" y="154" text-anchor="middle" font-size="13" fill="#475569">Basamak değerleri</text>
+</svg>

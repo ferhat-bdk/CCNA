@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect x="1" y="1" width="658" height="248" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="330" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">128 bitlik bir IPv6 adresi (/64 LAN)</text>
+
+  <!-- A -->
+  <rect x="30" y="70" width="250" height="60" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="155" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">A · 48 bit</text>
+  <text x="155" y="106" text-anchor="middle" font-size="16" fill="#0f172a" font-family="DejaVu Sans Mono, monospace">2001:0db8:6783</text>
+
+  <!-- B -->
+  <rect x="280" y="70" width="90" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="325" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#78350f">B · 16 bit</text>
+  <text x="325" y="106" text-anchor="middle" font-size="16" fill="#0f172a" font-family="DejaVu Sans Mono, monospace">0020</text>
+
+  <!-- C -->
+  <rect x="370" y="70" width="260" height="60" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="500" y="60" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532d">C · 64 bit</text>
+  <text x="500" y="106" text-anchor="middle" font-size="16" fill="#0f172a" font-family="DejaVu Sans Mono, monospace">0000:0000:0000:0002</text>
+
+  <!-- alt köşeli parantezler -->
+  <path d="M30 145 v10 h340 v-10" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="200" y="178" text-anchor="middle" font-size="15" fill="#1e293b">Ağ kısmı (prefix) = 64 bit</text>
+  <path d="M370 145 v10 h260 v-10" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="500" y="178" text-anchor="middle" font-size="15" fill="#1e293b">Host kısmı = 64 bit</text>
+
+  <text x="330" y="222" text-anchor="middle" font-size="15" fill="#334155">Kısa yazımı: <tspan font-family="DejaVu Sans Mono, monospace">2001:db8:6783:20::2/64</tspan></text>
+</svg>

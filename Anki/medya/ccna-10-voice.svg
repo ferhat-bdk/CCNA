@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="680" height="270" fill="#ffffff"/>
+  <!-- switch -->
+  <rect x="30" y="40" width="150" height="60" rx="8" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <text x="105" y="77" font-size="18" font-weight="bold" text-anchor="middle" fill="#111827">SW-A</text>
+  <!-- phone -->
+  <rect x="290" y="40" width="130" height="60" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+  <text x="355" y="68" font-size="16" font-weight="bold" text-anchor="middle" fill="#065f46">IP telefon</text>
+  <text x="355" y="88" font-size="13" text-anchor="middle" fill="#065f46">(Cisco)</text>
+  <!-- pc -->
+  <rect x="530" y="40" width="120" height="60" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="2"/>
+  <text x="590" y="76" font-size="16" font-weight="bold" text-anchor="middle" fill="#111827">PC-A</text>
+  <!-- links -->
+  <line x1="180" y1="70" x2="290" y2="70" stroke="#374151" stroke-width="3"/>
+  <line x1="420" y1="70" x2="530" y2="70" stroke="#374151" stroke-width="3"/>
+  <text x="192" y="60" font-size="13" fill="#374151">g1/0</text>
+  <!-- config box -->
+  <rect x="30" y="140" width="400" height="116" rx="6" fill="#111827"/>
+  <g font-family="DejaVu Sans Mono, Courier New, monospace" font-size="14" fill="#e5e7eb">
+    <text x="46" y="168">interface g1/0</text>
+    <text x="70" y="192">switchport mode access</text>
+    <text x="70" y="216">switchport access vlan 10</text>
+    <text x="70" y="240">switchport voice vlan 99</text>
+  </g>
+  <line x1="105" y1="100" x2="105" y2="140" stroke="#6b7280" stroke-width="2" stroke-dasharray="5,4"/>
+</svg>

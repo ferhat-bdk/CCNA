@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 385" width="800" height="385" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="798" height="383" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<!-- bağlantılar -->
+<line x1="190" y1="38" x2="330" y2="80" stroke="#475569" stroke-width="2.5"/>
+<line x1="190" y1="98" x2="330" y2="90" stroke="#475569" stroke-width="2.5"/>
+<line x1="190" y1="158" x2="330" y2="100" stroke="#475569" stroke-width="2.5"/>
+<line x1="470" y1="90" x2="640" y2="90" stroke="#475569" stroke-width="2.5"/>
+<!-- hostlar -->
+<rect x="20" y="15" width="170" height="46" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="105" y="34" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">Host-A</text>
+<text x="105" y="53" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.10</text>
+<rect x="20" y="75" width="170" height="46" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="105" y="94" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">Host-B</text>
+<text x="105" y="113" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.11</text>
+<rect x="20" y="135" width="170" height="46" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="105" y="154" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">Host-C</text>
+<text x="105" y="173" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.12</text>
+<!-- router -->
+<rect x="330" y="60" width="140" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="400" y="85" text-anchor="middle" font-size="15" fill="#1d4ed8" font-weight="bold">Router-A</text>
+<text x="400" y="107" text-anchor="middle" font-size="14" fill="#1e293b">PAT (overload)</text>
+<text x="478" y="80" font-size="13" fill="#c2410c" font-weight="bold">G0/1: 203.0.113.1</text>
+<text x="555" y="110" text-anchor="middle" font-size="13" fill="#64748b">İnternet</text>
+<!-- sunucu -->
+<rect x="640" y="60" width="150" height="60" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="715" y="84" text-anchor="middle" font-size="14" fill="#c2410c" font-weight="bold">Web sunucusu</text>
+<text x="715" y="106" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">198.51.100.80</text>
+<!-- tablo -->
+<text x="20" y="210" font-size="13" fill="#475569">show ip nat translations (sadeleştirilmiş)</text>
+<rect x="20" y="220" width="760" height="30" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="20" y="250" width="760" height="90" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="320" y="310" width="230" height="30" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+<line x1="20" y1="280" x2="780" y2="280" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="20" y1="310" x2="780" y2="310" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="90" y1="220" x2="90" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="320" y1="220" x2="320" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="550" y1="220" x2="550" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+<g font-size="14" fill="#1e293b" font-weight="bold">
+<text x="55" y="240" text-anchor="middle">Pro</text>
+<text x="205" y="240" text-anchor="middle">Inside local</text>
+<text x="435" y="240" text-anchor="middle">Inside global</text>
+<text x="665" y="240" text-anchor="middle">Outside global</text>
+</g>
+<g font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">
+<text x="55" y="270" text-anchor="middle">tcp</text>
+<text x="205" y="270" text-anchor="middle">192.168.1.10:50001</text>
+<text x="435" y="270" text-anchor="middle">203.0.113.1:50001</text>
+<text x="665" y="270" text-anchor="middle">198.51.100.80:443</text>
+<text x="55" y="300" text-anchor="middle">tcp</text>
+<text x="205" y="300" text-anchor="middle">192.168.1.11:50002</text>
+<text x="435" y="300" text-anchor="middle">203.0.113.1:50002</text>
+<text x="665" y="300" text-anchor="middle">198.51.100.80:443</text>
+<text x="55" y="330" text-anchor="middle">tcp</text>
+<text x="205" y="330" text-anchor="middle">192.168.1.12:50001</text>
+<text x="435" y="330" text-anchor="middle" font-weight="bold">203.0.113.1:  ?</text>
+<text x="665" y="330" text-anchor="middle">198.51.100.80:443</text>
+</g>
+<text x="400" y="368" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ip nat inside source list 1 interface G0/1 overload</text>
+</svg>

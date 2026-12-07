@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" width="640" height="390" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="638" height="388" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="100" y1="142" x2="230" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="142" x2="410" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="230" y1="142" x2="230" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="230" y1="142" x2="410" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="410" y1="142" x2="230" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="410" y1="142" x2="410" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="540" y1="142" x2="230" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="540" y1="142" x2="410" y2="68" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="252" x2="100" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="252" x2="230" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="230" y1="252" x2="100" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="230" y1="252" x2="230" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="410" y1="252" x2="410" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="410" y1="252" x2="540" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="540" y1="252" x2="410" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="540" y1="252" x2="540" y2="178" stroke="#64748b" stroke-width="2"/>
+<line x1="100" y1="288" x2="100" y2="318" stroke="#64748b" stroke-width="2"/>
+<text x="100" y="334" text-anchor="middle" font-size="13" fill="#334155">PC</text>
+<line x1="230" y1="288" x2="230" y2="318" stroke="#64748b" stroke-width="2"/>
+<text x="230" y="334" text-anchor="middle" font-size="13" fill="#334155">AP</text>
+<line x1="410" y1="288" x2="410" y2="318" stroke="#64748b" stroke-width="2"/>
+<text x="410" y="334" text-anchor="middle" font-size="13" fill="#334155">PC</text>
+<line x1="540" y1="288" x2="540" y2="318" stroke="#64748b" stroke-width="2"/>
+<text x="540" y="334" text-anchor="middle" font-size="13" fill="#334155">Yazıcı</text>
+<rect x="36" y="132" width="568" height="56" rx="10" fill="none" stroke="#f97316" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="620" y="168" text-anchor="middle" font-size="26" fill="#f97316" font-weight="bold">?</text>
+<rect x="182.0" y="32.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="230" y="55" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-1</text>
+<rect x="362.0" y="32.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="410" y="55" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-2</text>
+<rect x="52.0" y="142.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="100" y="165" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-3</text>
+<rect x="182.0" y="142.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="230" y="165" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-4</text>
+<rect x="362.0" y="142.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="410" y="165" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-5</text>
+<rect x="492.0" y="142.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="540" y="165" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-6</text>
+<rect x="52.0" y="252.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="100" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-7</text>
+<rect x="182.0" y="252.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="230" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-8</text>
+<rect x="362.0" y="252.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="410" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-9</text>
+<rect x="492.0" y="252.0" width="96" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="540" y="275" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">SW-10</text>
+<text x="165" y="370" text-anchor="middle" font-size="13" fill="#64748b">Bina 1</text>
+<text x="475" y="370" text-anchor="middle" font-size="13" fill="#64748b">Bina 2</text>
+</svg>

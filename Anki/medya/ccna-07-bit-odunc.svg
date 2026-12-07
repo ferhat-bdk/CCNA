@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 225" width="720" height="225" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="223" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360" y="32" text-anchor="middle" font-size="16" fill="#1e293b" font-weight="bold">10.67.83.0/24 ağından bit ödünç alınıyor</text>
+<rect x="30" y="80" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="80" y="108" text-anchor="middle" font-size="18" fill="#1e293b" font-weight="bold" font-family="DejaVu Sans Mono, monospace">10</text>
+<text x="80" y="72" text-anchor="middle" font-size="13" fill="#475569">1. oktet</text>
+<rect x="140" y="80" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="190" y="108" text-anchor="middle" font-size="18" fill="#1e293b" font-weight="bold" font-family="DejaVu Sans Mono, monospace">67</text>
+<text x="190" y="72" text-anchor="middle" font-size="13" fill="#475569">2. oktet</text>
+<rect x="250" y="80" width="100" height="44" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+<text x="300" y="108" text-anchor="middle" font-size="18" fill="#1e293b" font-weight="bold" font-family="DejaVu Sans Mono, monospace">83</text>
+<text x="300" y="72" text-anchor="middle" font-size="13" fill="#475569">3. oktet</text>
+<rect x="370" y="80" width="40" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="390" y="108" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="bold">S</text>
+<text x="390" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">128</text>
+<rect x="410" y="80" width="40" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="430" y="108" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="bold">S</text>
+<text x="430" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">64</text>
+<rect x="450" y="80" width="40" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="470" y="108" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="bold">S</text>
+<text x="470" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">32</text>
+<rect x="490" y="80" width="40" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="510" y="108" text-anchor="middle" font-size="16" fill="#1d4ed8" font-weight="bold">S</text>
+<text x="510" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">16</text>
+<rect x="530" y="80" width="40" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="550" y="108" text-anchor="middle" font-size="16" fill="#15803d" font-weight="bold">H</text>
+<text x="550" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">8</text>
+<rect x="570" y="80" width="40" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="590" y="108" text-anchor="middle" font-size="16" fill="#15803d" font-weight="bold">H</text>
+<text x="590" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">4</text>
+<rect x="610" y="80" width="40" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="630" y="108" text-anchor="middle" font-size="16" fill="#15803d" font-weight="bold">H</text>
+<text x="630" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">2</text>
+<rect x="650" y="80" width="40" height="44" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="670" y="108" text-anchor="middle" font-size="16" fill="#15803d" font-weight="bold">H</text>
+<text x="670" y="72" text-anchor="middle" font-size="13" fill="#475569" font-family="DejaVu Sans Mono, monospace">1</text>
+<text x="530" y="56" text-anchor="middle" font-size="13" fill="#475569">4. oktet (bit değerleri)</text>
+<path d="M30 134 v8 H350 v-8" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="190.0" y="162" text-anchor="middle" font-size="14" fill="#475569" font-weight="bold">Ağ kısmı: 24 bit (değişmez)</text>
+<path d="M370 134 v8 H528 v-8" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="449.0" y="162" text-anchor="middle" font-size="14" fill="#1d4ed8" font-weight="bold">Subnet bitleri</text>
+<path d="M532 134 v8 H690 v-8" fill="none" stroke="#15803d" stroke-width="2"/>
+<text x="611.0" y="162" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">Host bitleri</text>
+<text x="360" y="205" text-anchor="middle" font-size="15" fill="#1e293b" font-weight="bold">Yeni maske: /28</text>
+</svg>

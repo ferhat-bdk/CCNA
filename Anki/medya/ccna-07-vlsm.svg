@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 225" width="720" height="225" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="223" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360" y="30" text-anchor="middle" font-size="16" fill="#1e293b" font-weight="bold">192.168.1.0/24 için VLSM planı (4. oktet)</text>
+<rect x="40.0" y="80" width="160.0" height="46" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="120.0" y="100" text-anchor="middle" font-size="14" fill="#1d4ed8" font-weight="bold">LAN-A /26</text>
+<text x="120.0" y="118" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">.0 – .63</text>
+<rect x="200.0" y="80" width="80.0" height="46" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="240.0" y="100" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">LAN-B /27</text>
+<text x="240.0" y="118" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">.64 – .95</text>
+<rect x="280.0" y="80" width="10.0" height="46" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<rect x="290.0" y="80" width="390.0" height="46" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<text x="485.0" y="100" text-anchor="middle" font-size="14" fill="#94a3b8" font-weight="bold">Boş</text>
+<text x="485.0" y="118" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">.100 – .255</text>
+<line x1="285.0" y1="126" x2="285.0" y2="156" stroke="#c2410c" stroke-width="2"/>
+<text x="291.0" y="172" text-anchor="middle" font-size="14" fill="#c2410c" font-weight="bold">Router bağlantısı /30: .96 – .99</text>
+<text x="40.0" y="72" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">0</text>
+<text x="200.0" y="72" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">64</text>
+<text x="680.0" y="72" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">256</text>
+<text x="360" y="205" text-anchor="middle" font-size="13" fill="#475569">İhtiyaç: LAN-A 50 host, LAN-B 20 host, router bağlantısı 2 host</text>
+</svg>

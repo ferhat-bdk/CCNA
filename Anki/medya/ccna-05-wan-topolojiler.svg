@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="248" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="130" y="42" text-anchor="middle" font-size="20" font-weight="bold" fill="#334155">A</text>
+<line x1="70" y1="90" x2="190" y2="90" stroke="#64748b" stroke-width="3"/>
+<line x1="70" y1="90" x2="70" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="70" y1="90" x2="190" y2="200" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="70" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">HQ</text>
+<rect x="160" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="190" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S1</text>
+<rect x="40" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="70" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S2</text>
+<rect x="160" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="190" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S3</text>
+<line x1="247" y1="20" x2="247" y2="230" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="365" y="42" text-anchor="middle" font-size="20" font-weight="bold" fill="#334155">B</text>
+<line x1="305" y1="90" x2="425" y2="90" stroke="#64748b" stroke-width="3"/>
+<line x1="305" y1="90" x2="305" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="305" y1="90" x2="425" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="425" y1="90" x2="425" y2="200" stroke="#64748b" stroke-width="3"/>
+<rect x="275" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="305" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">HQ</text>
+<rect x="395" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="425" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S1</text>
+<rect x="275" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="305" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S2</text>
+<rect x="395" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="425" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S3</text>
+<line x1="482" y1="20" x2="482" y2="230" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="600" y="42" text-anchor="middle" font-size="20" font-weight="bold" fill="#334155">C</text>
+<line x1="540" y1="90" x2="660" y2="90" stroke="#64748b" stroke-width="3"/>
+<line x1="540" y1="90" x2="540" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="540" y1="90" x2="660" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="660" y1="90" x2="540" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="660" y1="90" x2="660" y2="200" stroke="#64748b" stroke-width="3"/>
+<line x1="540" y1="200" x2="660" y2="200" stroke="#64748b" stroke-width="3"/>
+<rect x="510" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="540" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">HQ</text>
+<rect x="630" y="73" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="660" y="95" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S1</text>
+<rect x="510" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="540" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S2</text>
+<rect x="630" y="183" width="60" height="34" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="660" y="205" text-anchor="middle" font-size="15" font-weight="bold" fill="#0c4a6e">S3</text>
+</svg>

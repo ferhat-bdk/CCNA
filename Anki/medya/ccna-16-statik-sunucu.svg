@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" width="800" height="285" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="798" height="283" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="200" y="32" text-anchor="middle" font-size="15" fill="#c2410c" font-weight="bold">Dış ağ (outside)</text>
+<text x="640" y="32" text-anchor="middle" font-size="15" fill="#15803d" font-weight="bold">İç ağ (inside)</text>
+<line x1="430" y1="42" x2="430" y2="66" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<!-- bağlantılar -->
+<line x1="180" y1="98" x2="210" y2="98" stroke="#475569" stroke-width="2.5"/>
+<line x1="330" y1="98" x2="360" y2="98" stroke="#475569" stroke-width="2.5"/>
+<line x1="500" y1="98" x2="610" y2="98" stroke="#475569" stroke-width="2.5"/>
+<!-- dış istemci -->
+<rect x="20" y="70" width="160" height="56" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="100" y="93" text-anchor="middle" font-size="14" fill="#c2410c" font-weight="bold">Dış istemci</text>
+<text x="100" y="114" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">198.51.100.25</text>
+<!-- internet -->
+<ellipse cx="270" cy="98" rx="60" ry="30" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="270" y="103" text-anchor="middle" font-size="15" fill="#334155" font-weight="bold">İnternet</text>
+<!-- router -->
+<rect x="360" y="68" width="140" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="430" y="93" text-anchor="middle" font-size="15" fill="#1d4ed8" font-weight="bold">Router-A</text>
+<text x="430" y="115" text-anchor="middle" font-size="14" fill="#1e293b">statik NAT</text>
+<text x="424" y="152" text-anchor="end" font-size="13" fill="#c2410c" font-weight="bold">G0/1: ip nat outside</text>
+<text x="424" y="170" text-anchor="end" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">203.0.113.1</text>
+<text x="436" y="152" text-anchor="start" font-size="13" fill="#15803d" font-weight="bold">G0/0: ip nat inside</text>
+<text x="436" y="170" text-anchor="start" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.10.1</text>
+<!-- iç sunucu -->
+<rect x="610" y="70" width="170" height="56" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="695" y="93" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">İç web sunucusu</text>
+<text x="695" y="114" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.10.80</text>
+<!-- kural -->
+<rect x="20" y="195" width="760" height="70" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="400" y="223" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ip nat inside source static 192.168.10.80 203.0.113.80</text>
+<text x="400" y="250" text-anchor="middle" font-size="14" fill="#475569">Dış istemci tarayıcısına 203.0.113.80 yazıyor.</text>
+</svg>

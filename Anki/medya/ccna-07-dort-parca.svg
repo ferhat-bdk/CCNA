@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="198" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360" y="30" text-anchor="middle" font-size="16" fill="#1e293b" font-weight="bold">192.168.1.0/24 → dört eşit parça (/26)</text>
+<rect x="24" y="50" width="160" height="130" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="104" y="76" text-anchor="middle" font-size="15" fill="#1e293b" font-weight="bold">1. parça</text>
+<text x="104" y="104" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ID: .0</text>
+<text x="104" y="130" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Host: .1 – .62</text>
+<text x="104" y="156" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Bcast: .63</text>
+<rect x="194" y="50" width="160" height="130" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="274" y="76" text-anchor="middle" font-size="15" fill="#1e293b" font-weight="bold">2. parça</text>
+<text x="274" y="104" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ID: .64</text>
+<text x="274" y="130" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Host: .65 – .126</text>
+<text x="274" y="156" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Bcast: .127</text>
+<rect x="364" y="50" width="160" height="130" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="444" y="76" text-anchor="middle" font-size="15" fill="#1e293b" font-weight="bold">3. parça</text>
+<text x="444" y="104" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ID: ?</text>
+<text x="444" y="130" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Host: ?</text>
+<text x="444" y="156" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Bcast: ?</text>
+<rect x="534" y="50" width="160" height="130" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="614" y="76" text-anchor="middle" font-size="15" fill="#1e293b" font-weight="bold">4. parça</text>
+<text x="614" y="104" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ID: .192</text>
+<text x="614" y="130" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Host: .193 – .254</text>
+<text x="614" y="156" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Bcast: .255</text>
+</svg>

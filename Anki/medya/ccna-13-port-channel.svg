@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="680" height="440" fill="#f8fafc"/>
+<line x1="350.5644773102891" y1="114.18650200894702" x2="150.56447731028908" y2="344.186502008947" stroke="#334155" stroke-width="3"/>
+<line x1="329.4355226897109" y1="95.81349799105298" x2="129.43552268971092" y2="325.813497991053" stroke="#334155" stroke-width="3"/>
+<ellipse cx="240.0" cy="220.0" rx="42" ry="30" transform="rotate(131.0090869015702 240.0 220.0)" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="340.0" y1="105.0" x2="540.0" y2="335.0" stroke="#334155" stroke-width="3"/>
+<line x1="140.0" y1="335.0" x2="540.0" y2="335.0" stroke="#334155" stroke-width="3"/>
+<text x="340.0" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">VLAN 1 — hangi port bloklanır?</text>
+<text x="313.0424508999419" y="206.0560843432308" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/1–2</text>
+<text x="256.3290900728141" y="271.2764492944278" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/1–2</text>
+<rect x="63.0" y="201.0" width="94.0" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="110.0" y="217.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#5b21b6">Po1 (LACP)</text>
+<rect x="46.2" y="225.0" width="127.6" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="110.0" y="241.0" text-anchor="middle" font-size="14"  fill="#5b21b6">2 × 1 Gbps (3)</text>
+<text x="418.2707246071764" y="161.43593172834528" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/3</text>
+<text x="497.95034045667177" y="253.06748995526493" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/1</text>
+<rect x="393.0" y="207.0" width="94.0" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="440.0" y="223.0" text-anchor="middle" font-size="14"  fill="#0f172a">1 Gbps (4)</text>
+<text x="285.0" y="314.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/3</text>
+<text x="395.0" y="314.0" text-anchor="middle" font-size="14" font-weight="bold" fill="#7c2d12">Gi0/2</text>
+<rect x="293.0" y="322.0" width="94.0" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="340.0" y="338.0" text-anchor="middle" font-size="14"  fill="#0f172a">1 Gbps (4)</text>
+<rect x="235.0" y="66.0" width="210" height="78" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="340" y="88.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">SW-A (root)</text>
+<text x="340" y="110.0" text-anchor="middle" font-size="14" fill="#1e293b">Priority 24577</text>
+<text x="340" y="129.0" text-anchor="middle" font-size="14" fill="#1e293b">MAC 001A.2B00.0100</text>
+<rect x="35.0" y="296.0" width="210" height="78" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="140" y="318.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">SW-B</text>
+<text x="140" y="340.0" text-anchor="middle" font-size="14" fill="#1e293b">Priority 32769</text>
+<text x="140" y="359.0" text-anchor="middle" font-size="14" fill="#1e293b">MAC 001A.2B00.0B00</text>
+<rect x="435.0" y="296.0" width="210" height="78" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="540" y="318.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">SW-C</text>
+<text x="540" y="340.0" text-anchor="middle" font-size="14" fill="#1e293b">Priority 32769</text>
+<text x="540" y="359.0" text-anchor="middle" font-size="14" fill="#1e293b">MAC 001A.2B00.0C00</text>
+</svg>

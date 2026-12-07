@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" width="720" height="268" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="266" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="120" y="34" text-anchor="middle" font-size="20" fill="#0f172a" font-weight="bold">A</text>
+<line x1="120" y1="135" x2="55" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="120" y1="135" x2="185" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="120" y1="135" x2="55" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="120" y1="135" x2="185" y2="200" stroke="#64748b" stroke-width="2"/>
+<circle cx="55" cy="70" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="55" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş1</text>
+<circle cx="185" cy="70" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="185" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş2</text>
+<circle cx="55" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="55" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş3</text>
+<circle cx="185" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="185" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş4</text>
+<circle cx="120" cy="135" r="19" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="120" y="140" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">M</text>
+<text x="360" y="34" text-anchor="middle" font-size="20" fill="#0f172a" font-weight="bold">B</text>
+<line x1="240" y1="20" x2="240" y2="230" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="360" y1="135" x2="295" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="360" y1="135" x2="425" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="360" y1="135" x2="295" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="360" y1="135" x2="425" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="295" y1="70" x2="425" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="295" y1="200" x2="425" y2="200" stroke="#64748b" stroke-width="2"/>
+<circle cx="295" cy="70" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="295" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş1</text>
+<circle cx="425" cy="70" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="425" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş2</text>
+<circle cx="295" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="295" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş3</text>
+<circle cx="425" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="425" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş4</text>
+<circle cx="360" cy="135" r="19" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="360" y="140" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">M</text>
+<text x="600" y="34" text-anchor="middle" font-size="20" fill="#0f172a" font-weight="bold">C</text>
+<line x1="480" y1="20" x2="480" y2="230" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="535" y1="70" x2="665" y2="70" stroke="#64748b" stroke-width="2"/>
+<line x1="535" y1="70" x2="535" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="535" y1="70" x2="665" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="665" y1="70" x2="535" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="665" y1="70" x2="665" y2="200" stroke="#64748b" stroke-width="2"/>
+<line x1="535" y1="200" x2="665" y2="200" stroke="#64748b" stroke-width="2"/>
+<circle cx="535" cy="70" r="19" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="535" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">M</text>
+<circle cx="665" cy="70" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="665" y="75" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş1</text>
+<circle cx="535" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="535" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş2</text>
+<circle cx="665" cy="200" r="19" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="665" y="205" text-anchor="middle" font-size="13" fill="#0f172a" font-weight="bold">Ş3</text>
+<text x="360" y="252" text-anchor="middle" font-size="13" fill="#64748b">M = merkez ofis, Ş = şube</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" width="660" height="220" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="658" height="218" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="142" y1="170" x2="198" y2="170" stroke="#475569" stroke-width="3"/>
+<line x1="302" y1="170" x2="358" y2="170" stroke="#475569" stroke-width="3"/>
+<line x1="462" y1="170" x2="518" y2="170" stroke="#475569" stroke-width="3"/>
+<path d="M 90 150 C 90 45, 570 45, 570 150" fill="none" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 7"/>
+<rect x="38.0" y="152.0" width="104" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="90" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">Router-A</text>
+<rect x="198.0" y="152.0" width="104" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="250" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">Router-B</text>
+<rect x="358.0" y="152.0" width="104" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="410" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">Router-C</text>
+<rect x="518.0" y="152.0" width="104" height="36" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="570" y="175" text-anchor="middle" font-size="14" font-weight="bold" fill="#0c4a6e">Router-D</text>
+</svg>

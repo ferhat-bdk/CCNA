@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" width="720" height="190" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="718" height="188" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360" y="30" text-anchor="middle" font-size="16" fill="#1e293b" font-weight="bold">10.67.83.0/24 → /28 subnet sınırları (4. oktet)</text>
+<rect x="40" y="70" width="64" height="40" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="72" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">1.</text>
+<rect x="104" y="70" width="64" height="40" fill="#e0e7ff" stroke="#64748b" stroke-width="1.5"/>
+<text x="136" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">2.</text>
+<rect x="168" y="70" width="64" height="40" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="200" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">3.</text>
+<rect x="232" y="70" width="64" height="40" fill="#e0e7ff" stroke="#64748b" stroke-width="1.5"/>
+<text x="264" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">4.</text>
+<rect x="296" y="70" width="64" height="40" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="328" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">5.</text>
+<rect x="360" y="70" width="64" height="40" fill="#e0e7ff" stroke="#64748b" stroke-width="1.5"/>
+<text x="392" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">6.</text>
+<rect x="424" y="70" width="64" height="40" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="456" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">7.</text>
+<rect x="488" y="70" width="64" height="40" fill="#e0e7ff" stroke="#64748b" stroke-width="1.5"/>
+<text x="520" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">8.</text>
+<rect x="552" y="70" width="64" height="40" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
+<text x="584" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">9.</text>
+<rect x="616" y="70" width="64" height="40" fill="#e0e7ff" stroke="#64748b" stroke-width="1.5"/>
+<text x="648" y="96" text-anchor="middle" font-size="14" fill="#334155" font-weight="bold">10.</text>
+<line x1="40" y1="110" x2="40" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="40" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">0</text>
+<line x1="104" y1="110" x2="104" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="104" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">16</text>
+<line x1="168" y1="110" x2="168" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="168" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">32</text>
+<line x1="232" y1="110" x2="232" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="232" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">48</text>
+<line x1="296" y1="110" x2="296" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="296" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">64</text>
+<line x1="360" y1="110" x2="360" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="360" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">80</text>
+<line x1="424" y1="110" x2="424" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="424" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">96</text>
+<line x1="488" y1="110" x2="488" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="488" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">112</text>
+<line x1="552" y1="110" x2="552" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="552" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">128</text>
+<line x1="616" y1="110" x2="616" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="616" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">144</text>
+<line x1="680" y1="110" x2="680" y2="120" stroke="#334155" stroke-width="2"/>
+<text x="680" y="138" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">160</text>
+<path d="M348 66 l-7 -14 h14 z" fill="#dc2626"/>
+<text x="348" y="46" text-anchor="middle" font-size="15" fill="#dc2626" font-weight="bold">.77</text>
+<text x="360" y="172" text-anchor="middle" font-size="13" fill="#475569">Kutulardaki sayı subnet sırasıdır. Alttaki sayılar subnet ID'leri.</text>
+</svg>

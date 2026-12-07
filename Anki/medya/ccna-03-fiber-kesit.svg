@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="ok" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#dc2626"/></marker>
+<marker id="ok2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#7c3aed"/></marker></defs>
+<rect x="1" y="1" width="598" height="398" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="150" y="36" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Fiber A</text>
+<circle cx="150" cy="155" r="100" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="150" cy="155" r="7.2" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="150" y="98" text-anchor="middle" font-size="13" fill="#0c4a6e">kaplama 125 µm</text>
+<text x="150" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">çekirdek ≈ 9 µm</text>
+<text x="450" y="36" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Fiber B</text>
+<circle cx="450" cy="155" r="100" fill="#e0f2fe" stroke="#0369a1" stroke-width="2.5"/>
+<circle cx="450" cy="155" r="40" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="450" y="98" text-anchor="middle" font-size="13" fill="#0c4a6e">kaplama 125 µm</text>
+<text x="450" y="222" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">çekirdek ≈ 50 µm</text>
+<text x="300" y="288" text-anchor="middle" font-size="13" fill="#475569">ışığın kablo içindeki yolu</text>
+<rect x="40" y="300" width="220" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="40" y="325" width="220" height="6" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+<line x1="44" y1="328" x2="250" y2="328" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ok)"/>
+<rect x="340" y="300" width="220" height="56" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="340" y="314" width="220" height="28" fill="#fde68a" stroke="#b45309" stroke-width="1"/>
+<polyline points="344,318 366,338 388,318 410,338 432,318 454,338 476,318 498,338 520,318 542,338" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ok)"/>
+<polyline points="344,318 394,338 444,318 494,338 544,318" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ok2)"/>
+<text x="150" y="378" text-anchor="middle" font-size="13" fill="#334155">tek yol</text>
+<text x="450" y="378" text-anchor="middle" font-size="13" fill="#334155">birden çok yol</text>
+</svg>

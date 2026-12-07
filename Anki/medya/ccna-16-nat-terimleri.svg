@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 375" width="800" height="375" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="798" height="373" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="190" y="32" text-anchor="middle" font-size="15" fill="#15803d" font-weight="bold">İç ağ (inside)</text>
+<text x="615" y="32" text-anchor="middle" font-size="15" fill="#c2410c" font-weight="bold">Dış ağ (outside)</text>
+<line x1="400" y1="42" x2="400" y2="88" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="400" y1="208" x2="400" y2="232" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+<!-- bağlantılar -->
+<line x1="180" y1="82" x2="330" y2="115" stroke="#475569" stroke-width="2.5"/>
+<line x1="180" y1="172" x2="330" y2="135" stroke="#475569" stroke-width="2.5"/>
+<line x1="470" y1="125" x2="520" y2="125" stroke="#475569" stroke-width="2.5"/>
+<line x1="640" y1="125" x2="660" y2="125" stroke="#475569" stroke-width="2.5"/>
+<!-- hostlar -->
+<rect x="20" y="55" width="160" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="100" y="77" text-anchor="middle" font-size="15" fill="#15803d" font-weight="bold">Host-A</text>
+<text x="100" y="98" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.10</text>
+<rect x="20" y="145" width="160" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="100" y="167" text-anchor="middle" font-size="15" fill="#15803d" font-weight="bold">Host-B</text>
+<text x="100" y="188" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.11</text>
+<!-- router -->
+<rect x="330" y="95" width="140" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="400" y="120" text-anchor="middle" font-size="15" fill="#1d4ed8" font-weight="bold">Router-A</text>
+<text x="400" y="142" text-anchor="middle" font-size="14" fill="#1e293b">statik NAT</text>
+<text x="394" y="178" text-anchor="end" font-size="13" fill="#15803d" font-weight="bold">G0/0: ip nat inside</text>
+<text x="394" y="196" text-anchor="end" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">192.168.1.1</text>
+<text x="406" y="178" text-anchor="start" font-size="13" fill="#c2410c" font-weight="bold">G0/1: ip nat outside</text>
+<text x="406" y="196" text-anchor="start" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">203.0.113.1</text>
+<!-- internet -->
+<ellipse cx="580" cy="125" rx="60" ry="32" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="580" y="130" text-anchor="middle" font-size="15" fill="#334155" font-weight="bold">İnternet</text>
+<!-- sunucu -->
+<rect x="660" y="95" width="130" height="60" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="725" y="118" text-anchor="middle" font-size="13" fill="#c2410c" font-weight="bold">Web sunucusu</text>
+<text x="725" y="140" text-anchor="middle" font-size="13" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">198.51.100.80</text>
+<!-- paketler -->
+<rect x="20" y="240" width="360" height="82" rx="8" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+<text x="200" y="263" text-anchor="middle" font-size="14" fill="#15803d" font-weight="bold">① Host-A'nın paketi Router-A'ya girerken</text>
+<text x="40" y="287" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Kaynak: 192.168.1.10</text>
+<text x="40" y="310" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Hedef : 198.51.100.80</text>
+<rect x="420" y="240" width="360" height="82" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="600" y="263" text-anchor="middle" font-size="14" fill="#c2410c" font-weight="bold">② Aynı paket Router-A'dan çıkınca</text>
+<text x="440" y="287" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Kaynak: 203.0.113.10</text>
+<text x="440" y="310" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">Hedef : 198.51.100.80</text>
+<text x="400" y="355" text-anchor="middle" font-size="14" fill="#1e293b" font-family="DejaVu Sans Mono, monospace">ip nat inside source static 192.168.1.10 203.0.113.10</text>
+</svg>

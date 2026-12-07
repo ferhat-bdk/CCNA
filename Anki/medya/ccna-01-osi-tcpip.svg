@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" width="560" height="430" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="1" y="1" width="558" height="428" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="150" y="38" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">OSI</text>
+<text x="420" y="38" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">TCP/IP</text>
+<rect x="40" y="60" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="88" text-anchor="middle" font-size="16" fill="#0c4a6e">L7 Uygulama</text>
+<rect x="40" y="108" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="136" text-anchor="middle" font-size="16" fill="#0c4a6e">L6 Sunum</text>
+<rect x="40" y="156" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="184" text-anchor="middle" font-size="16" fill="#0c4a6e">L5 Oturum</text>
+<rect x="40" y="204" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="232" text-anchor="middle" font-size="16" fill="#0c4a6e">L4 Taşıma</text>
+<rect x="40" y="252" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="280" text-anchor="middle" font-size="16" fill="#0c4a6e">L3 Ağ</text>
+<rect x="40" y="300" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="328" text-anchor="middle" font-size="16" fill="#0c4a6e">L2 Veri bağlantı</text>
+<rect x="40" y="348" width="220" height="44" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="150" y="376" text-anchor="middle" font-size="16" fill="#0c4a6e">L1 Fiziksel</text>
+<rect x="320" y="60" width="200" height="140" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="420" y="137.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#78350f">A = ?</text>
+<rect x="320" y="204" width="200" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="420" y="233.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#78350f">B = ?</text>
+<rect x="320" y="252" width="200" height="44" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="420" y="281.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#78350f">C = ?</text>
+<rect x="320" y="300" width="200" height="92" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="420" y="353.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#78350f">D = ?</text>
+</svg>
